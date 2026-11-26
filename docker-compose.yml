@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  ispr-media-monitor:
+    build: .
+    container_name: ispr-media-monitoring-c2
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    restart: unless-stopped
